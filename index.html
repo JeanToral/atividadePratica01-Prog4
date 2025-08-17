@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programação 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header com navegação -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <h2>Jean Toral</h2>
+            </div>
+            <ul class="nav-list">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="main">
+        <!-- Seção de apresentação -->
+        <section id="sobre" class="hero">
+            <div class="hero-content">
+                <img src=./profile-image.jpg 
+                     alt="Foto de perfil" 
+                     class="profile-photo">
+                <div class="hero-text">
+                    <h1 class="hero-title">Olá! Eu sou Jean Toral</h1>
+                    <p class="hero-description" id="heroDescription">
+                        Estudante apaixonado por criar experiências digitais incríveis.
+                    </p>
+                    <button class="cta-button" id="welcomeBtn">Clique para saudação!</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de habilidades -->
+        <section id="habilidades" class="skills">
+            <div class="container">
+                <h2>Minhas Habilidades</h2>
+                <ul class="skills-list">
+                    <li class="skill-item">
+                        <strong>HTML5 & CSS3</strong> - Estruturação semântica e estilização moderna
+                    </li>
+                    <li class="skill-item">
+                        <strong>JavaScript</strong> - Interatividade e funcionalidades dinâmicas
+                    </li>
+                    <li class="skill-item">
+                        <strong>Design Responsivo</strong> - Layouts adaptativos para todos os dispositivos
+                    </li>
+                </ul>
+                
+                <!-- Canvas para demonstração visual -->
+                <div class="canvas-container">
+                    <h3>Demonstração Gráfica - Canvas</h3>
+                    <canvas id="skillsCanvas" width="400" height="200"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de projetos -->
+        <section id="projetos" class="projects">
+            <div class="container">
+                <h2>Meus Projetos</h2>
+                <div class="projects-toggle">
+                    <button class="toggle-btn" id="toggleProjectsBtn">
+                        Mostrar/Ocultar Projetos
+                    </button>
+                </div>
+                <div class="projects-content" id="projectsContent">
+                    <article class="project-card">
+                        <h3>Aluguel de estacionamento</h3>
+                        <p>Plataforma completa de aluguel online com seletor de vagas e cadastro completo.</p>
+                        <a href="https://github.com/fernandocschneider/park-alot" class="project-link">Ver projeto</a>
+                    </article>
+                    <article class="project-card">
+                        <h3>App de Tarefas</h3>
+                        <p>Aplicativo web para gerenciamento de tarefas com interface intuitiva e responsiva.</p>
+                        <a href="https://github.com/fernandocschneider/prog3-projeto-frameworks" class="project-link">Ver projeto</a>
+                    </article>
+                    <article class="project-card">
+                        <h3>Landing page</h3>
+                        <p>Site feito durante um curso</p>
+                        <a href="https://github.com/JeanToral/projetoRocketSeat" class="project-link">Ver projeto</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de contato -->
+        <section id="contato" class="contact">
+            <div class="container">
+                <h2>Entre em Contato</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <p>Vamos conversar sobre seu próximo projeto!</p>
+                        <div class="contact-links">
+                            <a href="mailto:jean.toral@unoesc.edu.br" class="contact-link">
+                                📧 jean.toral@unoesc.edu.br
+                            </a>
+                            <a href="https://steamcommunity.com/id/Jotats" target="_blank" class="contact-link">
+                                🎮 Steam
+                            </a>
+                            <a href="https://github.com/JeanToral" target="_blank" class="contact-link">
+                                🐱 GitHub
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="userName">Seu Nome:</label>
+                            <input type="text" id="userName" name="userName" required 
+                                   placeholder="Digite seu nome">
+                        </div>
+                        <div class="form-group">
+                            <label for="userEmail">Seu Email:</label>
+                            <input type="email" id="userEmail" name="userEmail" required 
+                                   placeholder="Digite seu email">
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar Saudação</button>
+                    </form>
+                    
+                    <div class="greeting-display" id="greetingDisplay"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Jean Toral. Desenvolvido com HTML5, CSS3 e JavaScript.</p>
+            <p>Página criada como atividade prática de desenvolvimento web.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
